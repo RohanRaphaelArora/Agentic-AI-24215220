@@ -1,0 +1,9 @@
+# Ignore private credentials and local notebook artifacts
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
