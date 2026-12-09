@@ -1,0 +1,81 @@
+{
+  "live_swagger_runs": [
+    {
+      "endpoint": "POST /analyze",
+      "request": {
+        "records": [
+          {
+            "subject": "Mathematics",
+            "mark": 78
+          },
+          {
+            "subject": "Statistics",
+            "mark": 64
+          },
+          {
+            "subject": "Python",
+            "mark": 91
+          }
+        ]
+      },
+      "http_status": 200,
+      "response": {
+        "subject_count": 3,
+        "record_count": 3,
+        "mean_mark": 77.67,
+        "median_mark": 78,
+        "highest_mark": 91,
+        "lowest_mark": 64,
+        "weakest_subjects": [
+          "Statistics"
+        ],
+        "overall_percentage": 77.67
+      },
+      "screenshot": "screenshots/01-analyze-success.png"
+    },
+    {
+      "endpoint": "POST /analyze",
+      "request": {
+        "records": [
+          {
+            "subject": "Mathematics",
+            "mark": 78
+          },
+          {
+            "subject": "Statistics",
+            "mark": 64
+          },
+          {
+            "subject": "Python",
+            "mark": 120
+          }
+        ]
+      },
+      "http_status": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "less_than_equal",
+            "loc": [
+              "body",
+              "records",
+              2,
+              "mark"
+            ],
+            "msg": "Input should be less than or equal to 100",
+            "input": 120,
+            "ctx": {
+              "le": 100
+            }
+          }
+        ]
+      },
+      "screenshot": "screenshots/02-validation-422.png"
+    }
+  ],
+  "automated_tests": {
+    "command": ".venv\\Scripts\\python.exe -m pytest -q",
+    "result": "5 passed"
+  },
+  "notes": "API key values are intentionally excluded. NVIDIA optional endpoint failure is recorded separately in nvidia_api_test.json."
+}

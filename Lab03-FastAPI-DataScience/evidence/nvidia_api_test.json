@@ -1,0 +1,8 @@
+{
+  "test": "Optional NVIDIA chat completion",
+  "credential_source": "private parent Agentic AI/.env (value intentionally not recorded)",
+  "result": "failed",
+  "application_http_status": 502,
+  "provider_http_status": 404,
+  "safe_observation": "NVIDIA returned Not Found for the selected chat model/account. No model response was produced. The key was not written to this evidence file."
+}
