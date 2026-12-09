@@ -1,0 +1,57 @@
+{
+  "steps": [
+    {
+      "step": 1,
+      "function": "load_data",
+      "records_loaded": 5
+    },
+    {
+      "step": 2,
+      "function": "clean_data",
+      "records_retained": 4,
+      "rows_dropped": 1
+    },
+    {
+      "step": 3,
+      "function": "calculate_metrics",
+      "output": {
+        "records_analyzed": 4,
+        "dropped_incomplete_rows": 1,
+        "mean_mark": 76.25,
+        "median_mark": 75.0,
+        "highest_mark": 91.0,
+        "lowest_mark": 64.0,
+        "weakest_subjects": [
+          "Statistics"
+        ],
+        "category_counts": {
+          "Needs practice": 0,
+          "Progressing": 2,
+          "Strong": 2
+        }
+      }
+    },
+    {
+      "step": 4,
+      "function": "generate_summary",
+      "output": "Analyzed 4 subject records. Mean: 76.25; median: 75.00; range: 64.00 to 91.00. Lowest-mark subject(s): Statistics. Categories (illustrative): Needs practice: 0, Progressing: 2, Strong: 2. Incomplete rows dropped: 1. Use this summary to guide review, not to make academic decisions."
+    }
+  ],
+  "metrics": {
+    "records_analyzed": 4,
+    "dropped_incomplete_rows": 1,
+    "mean_mark": 76.25,
+    "median_mark": 75.0,
+    "highest_mark": 91.0,
+    "lowest_mark": 64.0,
+    "weakest_subjects": [
+      "Statistics"
+    ],
+    "category_counts": {
+      "Needs practice": 0,
+      "Progressing": 2,
+      "Strong": 2
+    }
+  },
+  "report": "Analyzed 4 subject records. Mean: 76.25; median: 75.00; range: 64.00 to 91.00. Lowest-mark subject(s): Statistics. Categories (illustrative): Needs practice: 0, Progressing: 2, Strong: 2. Incomplete rows dropped: 1. Use this summary to guide review, not to make academic decisions."
+}

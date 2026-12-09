@@ -1,0 +1,8 @@
+Command: python -m pytest -q tests
+Observed result: 6 passed in 16.48s
+Exit status: 0
+
+Command: python main.py
+Observed result: completed successfully. Loaded 5 rows; retained 4 complete rows and dropped 1 incomplete row. Mean 76.25; median 75.00; highest 91.00; lowest 64.00; weakest subject Statistics. Final report printed successfully.
+
+These are results from an actual local run, not example-only output.
